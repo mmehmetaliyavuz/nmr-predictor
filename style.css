@@ -1,0 +1,11 @@
+.gradio-container{max-width:1400px!important;background:#f4f7fa!important;color:#142b3b!important}
+#hero{border:0;background:#142e3f;padding:24px 30px;border-radius:18px;color:white}
+#hero h1{font-size:2.2rem;margin:0;color:white;letter-spacing:-.055em}#hero p{color:#d3e3e8;margin:8px 0 0}
+#inputcard,#outputcard{border-radius:16px!important;border:1px solid #dbe4e9!important;background:white!important;padding:14px!important}
+.sketcher{background:#f8fafc;border:1px solid #d8e1e8;border-radius:12px;padding:12px}
+.sketch-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.sketch-tools button,.sketch-tools select{background:white;border:1px solid #b9c9d2;border-radius:7px;color:#15384a;padding:6px 10px;font-size:14px}
+#sk-canvas{width:100%;display:block;background-color:white;background-image:radial-gradient(#cbd5e1 1px,transparent 1px);background-size:18px 18px;border:1px solid #dbe4e9;border-radius:8px;min-height:190px;margin:10px 0;cursor:crosshair}
+#sk-message{font-size:14px;color:#526879}
+.molecule-drawing svg{max-width:100%;height:auto;display:block;margin:auto}
+#primary-btn{background:#0f766e;color:white;border:0;border-radius:10px;font-weight:700}

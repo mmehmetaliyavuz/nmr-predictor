@@ -1,0 +1,11 @@
+<div id="nmr-sketcher" class="sketcher">
+ <div class="sketch-tools">
+  <label>Atom <select id="sk-element"><option>C</option><option>N</option><option>O</option><option>S</option><option>F</option><option>Cl</option><option>Br</option><option>I</option><option>P</option><option>Si</option></select></label>
+  <label>Bağ <select id="sk-order"><option value="1">Tek</option><option value="2">Çift</option><option value="3">Üçlü</option></select></label>
+  <button type="button" data-tool="delete">Seçileni sil</button>
+  <button type="button" data-tool="undo">Geri al</button>
+  <button type="button" data-tool="clear">Temizle</button>
+ </div>
+ <svg id="sk-canvas" viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" aria-label="Molekül çizim alanı"></svg>
+ <p id="sk-message">Boş alana tıklayarak atom ekleyin. Bir atom seçip başka atoma tıklayarak bağ oluşturun. Seçili atom varken boş alana tıklarsanız bağlı bir atom eklenir.</p>
+</div>
