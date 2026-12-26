@@ -1,2 +1,2 @@
-// Set this to your actual published HTTPS Hugging Face Space app URL after approval.
-window.NMR_SPACE_URL = "";
+// Public Gradio prediction server.
+window.NMR_SPACE_URL = "https://nmr-lab-mmehmetaliyavuz.onrender.com";
